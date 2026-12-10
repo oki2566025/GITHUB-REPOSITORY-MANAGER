@@ -2,15 +2,10 @@
 chcp 65001 >nul
 title FORCE GIT UPLOAD
 
-cd /d "%~dp0"
-
 set /p REPO1=<"%~dp0REPO1.txt"
 set /p REPO2=<"%~dp0REPO2.txt"
-
+cd /d "%~dp0"
 git init
-
-git remote add origin1 "%REPO1%"
-git remote add origin2 "%REPO2%"
 
 git remote get-url origin1 >nul 2>&1
 if errorlevel 1 git remote add origin1 "%REPO1%"
@@ -47,15 +42,10 @@ if not defined REMOTE (
 git add -A
 git commit -m "upd"
 git branch -M main
-git push -u "%REMOTE%" main --force
+git push -u %REMOTE% main --force
 
 echo.
 echo UPLOAD TERMINE !
 echo DEPOT UTILISE : %REMOTE%
-
-git remote remove origin >nul 2>&1
-git remote remove origin1 >nul 2>&1
-git remote remove origin2 >nul 2>&1
-
 pause
 goto MENU
