@@ -6,6 +6,8 @@ set /p REPO1=<"%~dp0REPO1.txt"
 set /p REPO2=<"%~dp0REPO2.txt"
 cd /d "%~dp0"
 
+git init
+
 git remote get-url origin1 >nul 2>&1
 if errorlevel 1 git remote add origin1 "%REPO1%"
 git remote set-url origin1 "%REPO1%"

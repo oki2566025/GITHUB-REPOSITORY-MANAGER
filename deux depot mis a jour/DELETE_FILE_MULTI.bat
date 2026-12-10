@@ -28,7 +28,9 @@ set "REMOTE="
 set /p ORIGIN=Choisir l'origine :
 
 if "%ORIGIN%"=="1" set "REMOTE=origin1"
+if "%ORIGIN%"=="1" set "ORIGIN_NAME=GITHUB"
 if "%ORIGIN%"=="2" set "REMOTE=origin2"
+if "%ORIGIN%"=="2" set "ORIGIN_NAME=GTAHUB"
 
 if not defined REMOTE goto MENU
 
@@ -42,6 +44,9 @@ for /f "delims=" %%F in ('git ls-tree -r --name-only %REMOTE%/main') do (
     call set "FILE_%%COUNT%%=%%F"
 )
 
+echo.
+echo Choix : %REMOTE%
+echo Depot : %ORIGIN_NAME%
 echo.
 echo ALL. SUPPRIMER TOUS LES FICHIERS DISTANTS
 echo 0. QUITTER

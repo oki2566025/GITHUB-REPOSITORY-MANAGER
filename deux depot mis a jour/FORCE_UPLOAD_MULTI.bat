@@ -2,11 +2,10 @@
 chcp 65001 >nul
 title FORCE GIT UPLOAD
 
-git init
-
 set /p REPO1=<"%~dp0REPO1.txt"
 set /p REPO2=<"%~dp0REPO2.txt"
 cd /d "%~dp0"
+git init
 
 git remote get-url origin1 >nul 2>&1
 if errorlevel 1 git remote add origin1 "%REPO1%"
