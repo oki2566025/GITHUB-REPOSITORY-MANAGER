@@ -5,6 +5,10 @@ title GIT REMOTE FILE MANAGER
 set /p REPO=<"%~dp0REPO.txt"
 cd /d "%~dp0"
 
+git remote get-url origin >nul 2>&1
+if errorlevel 1 git remote add origin "%REPO%"
+git remote set-url origin "%REPO%"
+
 :MENU
 cls
 echo ==========================================
@@ -13,6 +17,8 @@ echo ==========================================
 echo.
 echo DEPOT GITHUB (origin)
 echo.
+
+git remote set-url origin "%REPO%"
 
 git remote get-url origin >nul 2>&1
 if errorlevel 1 git remote add origin "%REPO%"

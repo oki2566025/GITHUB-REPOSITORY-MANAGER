@@ -10,9 +10,11 @@ cd /d "%~dp0"
 
 git remote get-url origin1 >nul 2>&1
 if errorlevel 1 git remote add origin1 "%REPO1%"
+git remote set-url origin1 "%REPO1%"
 
 git remote get-url origin2 >nul 2>&1
 if errorlevel 1 git remote add origin2 "%REPO2%"
+git remote set-url origin2 "%REPO2%"
 
 :MENU
 cls

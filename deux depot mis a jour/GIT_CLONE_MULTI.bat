@@ -7,18 +7,12 @@ set /p REPO2=<"%~dp0REPO2.txt"
 cd /d "%~dp0"
 
 git remote get-url origin1 >nul 2>&1
-if errorlevel 1 (
-    git remote add origin1 "%REPO1%"
-) else (
-    git remote set-url origin1 "%REPO1%"
-)
+if errorlevel 1 git remote add origin1 "%REPO1%"
+git remote set-url origin1 "%REPO1%"
 
 git remote get-url origin2 >nul 2>&1
-if errorlevel 1 (
-    git remote add origin2 "%REPO2%"
-) else (
-    git remote set-url origin2 "%REPO2%"
-)
+if errorlevel 1 git remote add origin2 "%REPO2%"
+git remote set-url origin2 "%REPO2%"
 
 echo ==========================================
 echo       CHOIX DU DEPOT DISTANT
