@@ -2,12 +2,17 @@
 chcp 65001 >nul
 title GIT REMOTE FILE MANAGER
 
-set /p REPO=<"%~dp0REPO.txt"
+set /p REPO1=<"%~dp0REPO1.txt"
+set /p REPO2=<"%~dp0REPO2.txt"
 cd /d "%~dp0"
 
-git remote get-url origin >nul 2>&1
-if errorlevel 1 git remote add origin "%REPO%"
-git remote set-url origin "%REPO%"
+git remote get-url origin1 >nul 2>&1
+if errorlevel 1 git remote add origin1 "%REPO1%"
+git remote set-url origin1 "%REPO1%"
+
+git remote get-url origin2 >nul 2>&1
+if errorlevel 1 git remote add origin2 "%REPO2%"
+git remote set-url origin2 "%REPO2%"
 
 :MENU
 cls
@@ -15,16 +20,17 @@ echo ==========================================
 echo       SUPPRESSION DU DEPOT DISTANT
 echo ==========================================
 echo.
-echo DEPOT GITHUB (origin)
+echo 1. GITHUB (origin1)
+echo 2. GTAHUB (origin2)
 echo.
 
-git remote set-url origin "%REPO%"
+set "REMOTE="
+set /p ORIGIN=Choisir l'origine :
 
-git remote get-url origin >nul 2>&1
-if errorlevel 1 git remote add origin "%REPO%"
-git remote set-url origin "%REPO%"
+if "%ORIGIN%"=="1" set "REMOTE=origin1"
+if "%ORIGIN%"=="2" set "REMOTE=origin2"
 
-set "REMOTE=origin"
+if not defined REMOTE goto MENU
 
 git fetch %REMOTE%
 
@@ -61,7 +67,7 @@ exit /b
 
 :DELETE_ALL
 echo.
-echo Suppression de tous les fichiers de l'index Git...Veuillez patienter
+echo Suppression de tous les fichiers de l'index Git...Veuillez patienter 
 git ls-tree -r --name-only %REMOTE%/main > "%TEMP%\git_remote_files.txt"
 
 for /f "usebackq delims=" %%F in ("%TEMP%\git_remote_files.txt") do (
