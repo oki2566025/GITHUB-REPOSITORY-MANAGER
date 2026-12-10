@@ -1,7 +1,5 @@
 # GTAHUB-REPOSITORY-MANAGER
 
-# GTAHUB-REPOSITORY-MANAGER
-
 **GTAHUB Repository Manager** est un ensemble d'outils permettant de gérer plus facilement les dépôts Git à l'aide de scripts automatisés.
 
 L'objectif est de simplifier les opérations courantes sur les dépôts distants et locaux, sans avoir à utiliser manuellement les commandes Git.
