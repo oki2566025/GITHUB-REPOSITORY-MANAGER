@@ -1,0 +1,19 @@
+VODKA-RDNA-BINARIES
+
+
+⚠️ IMPORTANT — INSTALLATION DES FICHIERS INDISPENSABLES
+
+Cette archive ZIP contient les fichiers binaires et les dépendances nécessaires au démarrage de LARP.
+
+Ces fichiers sont indispensables au lancement du jeu et au bon fonctionnement de l'environnement d'exécution.
+
+📦 Instructions d'installation
+Téléchargez l'archive ZIP fournie.
+Placez l'archive dans le dossier où vous souhaitez installer LARP.
+Faites un clic droit sur l'archive et sélectionnez « Extraire tout ».
+Extrayez impérativement le contenu directement dans le dossier principal de LARP, au même emplacement que l'archive ZIP.
+Vérifiez que tous les fichiers extraits sont bien présents dans ce dossier.
+
+⚠️ Ne placez pas les fichiers extraits dans un autre emplacement et ne créez pas de sous-dossier supplémentaire. Ils doivent être accessibles depuis le dossier principal de LARP.
+
+Sans ces fichiers, LARP risque de ne pas démarrer correctement.
