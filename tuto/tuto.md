@@ -1,3 +1,17 @@
+titre github & git.gtahub.st
+vodka-rdna-precompiles
+
+titre binnary
+VODKA-RDNA-BINARIES
+
+
+description
+
+Projet communautaire AMD RDNA dédié à l'amélioration de la compatibilité graphique, aux optimisations GPU et aux adaptations pour les cartes graphiques Radeon. Développement indépendant autour des architectures RDNA et des solutions de compatibilité AMD.
+
+L'étiquette modèle
+virgule sans espace 
+
 VODKA-RDNA-BINARIES
 
 L'étiquette modèle
