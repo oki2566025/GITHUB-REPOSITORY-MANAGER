@@ -1,4 +1,5 @@
 .gitignore
+.git
 FORCE_UPLOAD.bat
 DELETE_FILE.bat
 GIT_SYNC_MODIF_DEPOT.bat
